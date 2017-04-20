@@ -6,7 +6,7 @@ Install-Package Globant.Selenium.Axe
 
 using Globant.Selenium.Axe;
 
-Enjoy!
+
 
 [TestMethod]
         public void TestAnalyzeTargetWithExtensions()
@@ -16,3 +16,5 @@ Enjoy!
             var results =  driver.Analyze();
             results.Should().NotBeNull(nameof(results));
         }
+
+**Enjoy!**
